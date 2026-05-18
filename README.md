@@ -1,5 +1,7 @@
 # Fill-Friendly Image Tools
 
+English | [中文](README_zh.md)
+
 Fill-Friendly Image Tools is a Gradio web app for simplifying images into fill-friendly
 color regions and generating brush-and-fill drawing plans, inspired by Tomodachi
 Life-style in-game drawing workflows.
